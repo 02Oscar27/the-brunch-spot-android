@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="terracota">#C96F4A</color>
+    <color name="cafe_oscuro">#65402B</color>
+    <color name="verde_oliva">#7E8756</color>
+    <color name="crema">#FFF9F2</color>
+    <color name="beige">#E8D1B2</color>
+    <color name="texto_oscuro">#4A4141</color>
+</resources>
